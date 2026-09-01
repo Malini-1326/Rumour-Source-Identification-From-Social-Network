@@ -51,9 +51,14 @@ Used to convert news text into numerical features that can be processed by the m
 ├── templates/
 │   └── index.html
 ├── static/
-│   └── Screenshots/
+│   ├── Screenshots/
+│   │   ├── news.png
+│   │   └── predict.png
+│   ├── success.gif
+│   └── fail.gif
 ├── LICENSE
 └── README.md
+```
 
 ## 📸 Screenshots
 
@@ -64,3 +69,41 @@ Used to convert news text into numerical features that can be processed by the m
 ### Prediction Output
 
 ![Prediction Output](static/Screenshots/predict.png)
+
+## ▶️ How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Malini-1326/Rumour-Source-Identification-From-Social-Network.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd Rumour-Source-Identification-From-Social-Network
+```
+
+### 3. Install required packages
+
+```bash
+pip install flask pandas scikit-learn numpy
+```
+
+### 4. Run the application
+
+```bash
+python app.py
+```
+
+Then open the local URL shown in the terminal.
+
+## 🎯 Project Objective
+
+The objective of this project is to demonstrate the use of Machine Learning and NLP techniques for detecting potentially fake or misleading news content.
+
+## 👩‍💻 Author
+
+**Malini S**
+
+GitHub: [Malini-1326](https://github.com/Malini-1326)
