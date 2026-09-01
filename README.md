@@ -1,20 +1,56 @@
-# Fake News Detection
+# Rumour Source Identification From Social Network
 
-This is a flask application that detects and identifies the fake or real news. The flask framework provides a robust and agile development environment and this application is based on the same. The `train_model_fakenews.py` can be used to tweak this model for further usage. The `news.csv` file contains the dataset used for the model's training. 
+A Machine Learning based web application that detects whether a given news statement is **Real or Fake**.
 
+## 📌 Project Overview
 
-## Algorithm used
-* Passive Aggressive Classifier - used for training and fitting.
-* TfidfVectorizer - used for vectorizing the input textual data and transform it.
+This project uses Machine Learning and Natural Language Processing (NLP) techniques to analyze news text and predict whether the given news is real or fake.
 
+The application is developed using Flask and provides a simple web interface where users can enter news and get a prediction.
 
-## Screenshots
+## 🚀 Features
 
-Paste the news:
+- Real or Fake News Detection
+- Text preprocessing
+- TF-IDF based text vectorization
+- Passive Aggressive Classifier
+- Flask web application
+- Simple and user-friendly interface
+- Real-time prediction
 
-![News Output](./static/Screenshots/news.png)
+## 🛠️ Technologies Used
 
+- Python
+- Flask
+- Scikit-learn
+- Pandas
+- NumPy
+- HTML
+- CSS
+- Machine Learning
+- Natural Language Processing (NLP)
 
-Press 'check' to predict the news:
+## 🧠 Algorithm Used
 
-![Prediction Output](./static/Screenshots/predict.png)
+### Passive Aggressive Classifier
+
+Used for training the machine learning model and classifying news as Real or Fake.
+
+### TF-IDF Vectorizer
+
+Used to convert news text into numerical features that can be processed by the machine learning model.
+
+## 📂 Project Structure
+
+```text
+├── app.py
+├── train_model_fakenews.py
+├── model_fakenews.pickle
+├── tfid.pickle
+├── news.csv
+├── templates/
+│   └── index.html
+├── static/
+│   └── Screenshots/
+├── LICENSE
+└── README.md
