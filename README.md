@@ -54,3 +54,13 @@ Used to convert news text into numerical features that can be processed by the m
 │   └── Screenshots/
 ├── LICENSE
 └── README.md
+
+## 📸 Screenshots
+
+### News Input
+
+![News Output](static/Screenshots/news.png)
+
+### Prediction Output
+
+![Prediction Output](static/Screenshots/predict.png)
